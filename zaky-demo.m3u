@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://zakytr.github.io/zaky-demo/big-buck-bunny.jpg" group-title="Test streams",Big Buck Bunny (HLS)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Tears-of-Steel" group-title="Test streams",Tears of Steel (HLS)
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-logo="https://zakytr.github.io/zaky-demo/big-buck-bunny.jpg" group-title="Blender Open Movies",Big Buck Bunny (short cut)
+https://zakytr.github.io/zaky-demo/big-buck-bunny.mp4
+#EXTINF:-1 tvg-logo="https://zakytr.github.io/zaky-demo/caminandes-1.jpg" group-title="Animation",Caminandes S01 E01
+https://zakytr.github.io/zaky-demo/caminandes-1.mp4
+#EXTINF:-1 tvg-logo="https://zakytr.github.io/zaky-demo/caminandes-2.jpg" group-title="Animation",Caminandes S01 E02
+https://zakytr.github.io/zaky-demo/caminandes-2.mp4
+#EXTINF:-1 tvg-logo="https://zakytr.github.io/zaky-demo/caminandes-3.jpg" group-title="Animation",Caminandes S01 E03
+https://zakytr.github.io/zaky-demo/caminandes-3.mp4
